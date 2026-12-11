@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Limon Bagchi</h1>
+<h1 align="center">Hi 👋, I'm LIMON BAGCHI</h1>
 <h3 align="center">Network Engineer · IoT & Django Developer from Dhaka, Bangladesh 🇧🇩</h3>
 
 <p align="center">
